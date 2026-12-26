@@ -1,0 +1,15 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:#0f172a;color:#e2e8f0}
+header{display:flex;gap:16px;align-items:center;padding:20px 28px;background:linear-gradient(90deg,#065f46,#0ea5e9);color:#fff}
+header h1{margin:0;font-size:28px}header p{margin:4px 0 0;opacity:.9}.logo{font-size:42px}.badge{margin-left:auto;background:#fff;color:#065f46;padding:6px 12px;border-radius:999px;font-weight:700}
+main{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:20px;max-width:1200px;margin:auto}
+.card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:20px}.wide{grid-column:1/-1}
+label{display:block;margin:14px 0 6px;font-weight:600}select,input{width:100%;padding:12px;border-radius:10px;border:1px solid #475569;background:#0f172a;color:#fff;font-size:16px}
+button{margin-top:16px;padding:13px 18px;border:0;border-radius:10px;background:#10b981;color:#fff;font-weight:800;cursor:pointer;font-size:16px}
+button.secondary{background:#334155}button:disabled{opacity:.45;cursor:not-allowed}.changes{display:flex;flex-wrap:wrap;gap:10px}
+#steps li{margin:10px 0;line-height:1.5}.done{color:#6ee7b7}.active{color:#fde68a}.muted{color:#94a3b8}
+.chat{background:#0f172a;border-radius:12px;padding:12px;margin:10px 0;line-height:1.5}.agent{border-left:4px solid #10b981}.seller{border-left:4px solid #f59e0b}
+.deal{background:#064e3b;border:1px solid #10b981;border-radius:14px;padding:18px}.price{font-size:32px;font-weight:900;color:#6ee7b7}.strike{text-decoration:line-through;color:#94a3b8}
+table{width:100%;border-collapse:collapse;margin-top:10px}th,td{padding:9px;border-bottom:1px solid #334155;text-align:left}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;padding:20px}.hidden{display:none}
+.modal-box{background:#1e293b;border-radius:18px;padding:26px;max-width:520px;width:100%}footer{text-align:center;padding:20px;color:#94a3b8}
+@media(max-width:800px){main{grid-template-columns:1fr}header{flex-wrap:wrap}}
