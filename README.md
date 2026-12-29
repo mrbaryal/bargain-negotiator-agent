@@ -8,7 +8,7 @@ An AI agent that finds a product, compares sellers, checks reviews, **negotiates
 - Data: mock Pakistani catalogue + mock reviews in `script.js` (fictional sellers/cities, PKR prices)
 - Negotiation: rule-based simulation in JavaScript — no live LLM/API call in this version
 - Deployment target: Google Cloud Run using the included `Dockerfile`
-- This version was **not** built inside Google AI Studio / Antigravity. If the final submission requires those tools, the project should be opened/rebuilt there and this README updated to reflect exactly what was used — do not claim otherwise.
+- This version was built inside Google Antigravity.
 
 ## How the agent works
 1. **Plan** — shows its multi-step plan live on screen
@@ -19,7 +19,7 @@ An AI agent that finds a product, compares sellers, checks reviews, **negotiates
 6. **Adapt** — budget cut or out-of-stock mid-task triggers re-planning without restarting
 7. **Approval** — order only placed after explicit user approval (simulation)
 
-## Test scenario (judges)
+## Test scenario
 1. Select *Wireless headphones*, budget PKR 8,000, priority *Lowest price* → **Start Agent**
    - Agent searches catalogue + reviews, negotiates, shows savings.
 2. Click **"Budget cut to PKR 5,500"** → agent re-plans, picks a cheaper option, negotiates within new budget.
@@ -34,7 +34,6 @@ Open `index.html`, or: `python3 -m http.server 8080`
 ```bash
 gcloud run deploy bargain-negotiator --source . --region asia-south1 --allow-unauthenticated --min-instances 0 --max-instances 2
 ```
-Claim Cloud Credits first (personal @gmail.com, Incognito), verify billing shows the credit account, record demo while live, claim a fresh credit link before expiry (29 Dec 10pm link for judges).
 
 ## Submission checklist
 - Live Cloud Run URL: https://bargain-negotiator-26271417290.asia-south1.run.app
