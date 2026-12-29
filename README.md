@@ -39,7 +39,7 @@ gcloud run deploy bargain-negotiator --source . --region asia-south1 --allow-una
 - Live Cloud Run URL: https://bargain-negotiator-26271417290.asia-south1.run.app
 - [ ] Public GitHub repo with this README
 - [ ] 2–3 min demo video at the Cloud URL
-- [ ] Screenshots ZIP <10MB named `BuildSprint_YourName_Category1`
+- [ ] Screenshots ZIP <10MB named `BuildSprint_AttaullahKhanBaryal_Category1`
 - [ ] Deadline: 29 Dec 2026, 11:59 PM PKT
 
 Mock Pakistani data only (PKR, fictional local sellers/cities). No real customer data, no API keys in code.
